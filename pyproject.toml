@@ -1,12 +1,11 @@
 [project]
 name = "groundcheck"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
+description = "A deterministic checker for evaluating AI answer grounding against reference documents."readme = "README.md"
 authors = [
     { name = "shobhaa-ai", email = "shobhasinghncr@gmail.com" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = []
 
 [project.scripts]

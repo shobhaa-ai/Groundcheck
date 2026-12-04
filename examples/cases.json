@@ -14,5 +14,10 @@
     "name": "partially supported",
     "answer": "Employees receive 20 days of annual paid leave per year. Employees can carry forward 10 unused days.",
     "expected_verdicts": ["SUPPORTED", "UNSUPPORTED"]
-  }
+  },
+  {
+  "name": "partially supported",
+  "answer": "Planned leave must be approved by manager 30 days in advance.",
+  "expected_verdicts": ["PARTIALLY_SUPPORTED"]
+}
 ]
